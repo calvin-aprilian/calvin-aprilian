@@ -1,72 +1,33 @@
-<div align="center">
-
 # Moch. Calvin Aprilian
-### **Security Researcher & Autonomous AI Systems Architect**
 
-```text
-[ INDEPENDENT RESEARCH ] -- [ CYBER SECURITY & VAPT ] -- [ AUTONOMOUS SWARMS ]
-```
+Undergraduate Computer Engineering student at Politeknik Negeri Jember (Polije), focusing on cybersecurity (CTF), network administration, and backend/systems development.
 
-[![GitHub Followers](https://img.shields.io/github/followers/calvin-aprilian?label=Followers&style=for-the-badge&color=0000f2)](https://github.com/calvin-aprilian)
-[![Profile Views](https://komarev.com/ghpvc/?username=calvin-aprilian&style=for-the-badge&color=0000f2)](https://github.com/calvin-aprilian)
-[![Email](https://img.shields.io/badge/Email-calvin.aprilian280406%40gmail.com-0000f2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:calvin.aprilian280406@gmail.com)
-
----
-
-</div>
-
-## 📌 Executive Summary
-
-Independent Security Researcher and Systems Architect specialized in **Web Application Penetration Testing (VAPT)**, **API Security Audits**, **Capture The Flag (CTF - Cryptography, Binary & Forensics)**, and **Decentralized Multi-Agent Swarm Engineering**.
-
-- 🔭 **Primary Focus:** High-impact Web & API Vulnerability Assessment, Smart Contract Auditing, and SMT/SAT Cryptanalysis.
-- ⚡ **Autonomous Swarm Research:** Architecting token-exhaustion resilient AI multi-agent swarms with decentralized blackboard state and real-time C2 telemetry.
-- 🛡️ **Methodologies:** OWASP Top 10, Zero-Knowledge verification, Z3 SMT algebraic reduction, Franklin-Reiter attacks, and automated security pipelines.
-
----
-
-## ⚡ Featured Engineering & Security Repositories
-
-| Repository | Focus Area | Description |
-| :--- | :--- | :--- |
-| 🔱 **Hermes Swarm (7DeadlySins)** `[PRIVATE LAB]` | `AI Swarm` `C2 HUD` `CTF Solver` | Autonomous P2P multi-agent orchestrator inspired by OpenAI–METR swarm reports. Features blackboard state, permadeath/succession protocols, and a real-time C2 dashboard. |
-| 🎯 **[ctf-ai-tools](https://github.com/calvin-aprilian/ctf-ai-tools)** | `Security` `Automation` `CTF` | AI-assisted CTF solver suite with 11 specialized tools, automated payload generators, and flag verification frameworks for pwn, crypto, and forensics. |
-| 🔍 **[python-tools](https://github.com/calvin-aprilian/python-tools)** | `VAPT` `API Security` | Automated API vulnerability scanner and misconfiguration detector targeting exposed endpoints, broken object level authorization (BOLA), and JWT tampering. |
-| ⚡ **[ai-gateway-platform](https://github.com/calvin-aprilian/ai-gateway-platform)** | `Next.js` `E-Commerce` `Security` | Fullstack Next.js commerce gateway for high-concurrency AI APIs with rate limiting, secure key hashing, and automated webhooks. |
-| 📊 **[memecoin-paper-bot](https://github.com/calvin-aprilian/memecoin-paper-bot)** | `Quantitative` `Solana DEX` | Deterministic telemetry collection, pool liquidity tracking, and low-latency algorithmic paper-trading on Solana DEXs. |
-| 🔬 **[ctf-forensics](https://github.com/calvin-aprilian/ctf-forensics)** | `Forensics` `Stego` | Disk forensics tools for ext4 partition analysis, steganography payload extraction, and PCAP network stream reconstruction. |
-
----
-
-## 🛠️ Technical Weaponry
-
-```text
-[ Offensive Security ] Burp Suite Pro, Metasploit, Nmap, Nuclei, Wireshark, SQLMap, FFuf
-[ Reverse & Crypto   ] Z3 SMT Solver, Ghidra, Pwntools, SPN Inversion, Franklin-Reiter
-[ Languages & Core   ] Python 3.11+, TypeScript, JavaScript (Node.js), Bash, Solidity, PHP
-[ Frameworks & Web   ] Next.js, React, Tailwind CSS, FastAPI, SQLite, Docker, Git
-[ Systems & Infra    ] Linux (Arch/Debian/WSL2), Windows Internals, VirtualBox Automation
-```
-
----
-
-## 📈 GitHub Telemetry
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=calvin-aprilian&show_icons=true&theme=tokyonight&hide_border=true&bg_color=08090a&title_color=0000f2&icon_color=0000f2&text_color=ffffff" height="165" alt="Calvin's GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=calvin-aprilian&layout=compact&theme=tokyonight&hide_border=true&bg_color=08090a&title_color=0000f2&text_color=ffffff" height="165" alt="Calvin's Top Languages" />
-
-</div>
-
----
-
-## 📬 Connect & Collaborate
-
+- **Interests:** CTF (Web, Forensics, Cryptography), Linux & Network Labs, Tooling & Automation
 - **Email:** [calvin.aprilian280406@gmail.com](mailto:calvin.aprilian280406@gmail.com)
-- **GitHub:** [@calvin-aprilian](https://github.com/calvin-aprilian)
-- **Instagram:** [@calvin_aprilian](https://instagram.com/calvin_aprilian)
 
-<div align="center">
-<sub>Designed with clean engineering discipline. Zero AI slop. <b>Think more, do less.</b></sub>
-</div>
+---
+
+### Selected Repositories
+
+- **[ctf-ai-tools](https://github.com/calvin-aprilian/ctf-ai-tools)**  
+  Modular CTF toolkit and solver framework for forensics, cryptography, pwn, and web challenges.
+
+- **[memecoin-paper-bot](https://github.com/calvin-aprilian/memecoin-paper-bot)**  
+  Deterministic telemetry collection and paper-trading simulation engine on Solana DEX built with TypeScript.
+
+- **[ai-office](https://github.com/calvin-aprilian/ai-office)**  
+  Multi-agent workflow and task orchestration environment in Python with automated test coverage.
+
+- **[ctf-forensics](https://github.com/calvin-aprilian/ctf-forensics)**  
+  Python utilities for ext4 filesystem parsing, disk forensics, and steganography inspection.
+
+- **[sistomate](https://github.com/calvin-aprilian/sistomate)**  
+  IoT-based plant monitoring and automated irrigation platform (firmware, relational database, and web dashboard).
+
+---
+
+### Technical Focus
+
+- **Languages:** Python, TypeScript, JavaScript, Bash, SQL, C/C++
+- **Security & Analysis:** Linux (Debian/Ubuntu/WSL2), Burp Suite, Wireshark, Ghidra, Pwntools, Docker, Git
+- **Networking & Systems:** Routing (VyOS), Network Topologies, VirtualBox, REST APIs
